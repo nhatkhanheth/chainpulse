@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import path from 'path'
 
 export default defineConfig({
-  base: '/chainpulse/',   // ← fix cho GitHub Pages
+  base: '/chainpulse/',
   plugins: [react()],
   resolve: {
     alias: {
